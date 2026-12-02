@@ -1,0 +1,1645 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>워렌 버핏의 투자 철학과 2027년 한·미 주식시장 전망 (완전판)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --surface-tint: #eff6ff;
+      --ink: #0f172a;
+      --ink-secondary: #334155;
+      --ink-muted: #64748b;
+      --navy-dark: #0f172a;
+      --navy: #1e3a8a;
+      --blue: #2563eb;
+      --blue-light: #dbeafe;
+      --blue-border: #bfdbfe;
+      --gold: #d97706;
+      --gold-bright: #f59e0b;
+      --gold-light: #fef3c7;
+      --gold-border: #fde68a;
+      --emerald: #059669;
+      --emerald-light: #d1fae5;
+      --rose: #dc2626;
+      --rose-light: #fee2e2;
+      --border: #e2e8f0;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 12px 28px -6px rgba(15, 23, 42, 0.09), 0 4px 10px -4px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 22px 45px -12px rgba(15, 23, 42, 0.16);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Noto Sans KR', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* Sticky Glass Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 120;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.9);
+      padding: 12px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.02rem;
+      color: var(--navy-dark);
+      letter-spacing: -0.02em;
+    }
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+    }
+    .brand-badge {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #fff;
+      font-size: 0.72rem;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+    }
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.86rem;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: var(--shadow-sm);
+    }
+    .btn:hover:not(:disabled) {
+      background: var(--surface-soft);
+      border-color: #cbd5e1;
+      transform: translateY(-1px);
+    }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 4px 12px rgba(30, 58, 138, 0.25);
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: linear-gradient(135deg, #172554 0%, #1d4ed8 100%);
+      border-color: transparent;
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+      color: #92400e;
+      border-color: #fcd34d;
+    }
+    .btn-gold:hover:not(:disabled) {
+      background: #fde68a;
+    }
+
+    /* Progress Bar */
+    .progress-track {
+      width: 100%;
+      height: 4px;
+      background: #e2e8f0;
+      position: sticky;
+      top: 59px;
+      z-index: 115;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 12.5%;
+      background: linear-gradient(90deg, var(--blue), var(--gold-bright));
+      transition: width 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* Slide Pills Bar */
+    .slide-pills-wrap {
+      max-width: 1140px;
+      margin: 18px auto 0;
+      padding: 0 20px;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .slide-pills-wrap::-webkit-scrollbar { display: none; }
+    .nav-pill {
+      white-space: nowrap;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      font-family: inherit;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid var(--border);
+      color: var(--ink-muted);
+      cursor: pointer;
+      transition: all 0.18s ease;
+      box-shadow: var(--shadow-sm);
+    }
+    .nav-pill:hover { border-color: var(--blue); color: var(--blue); }
+    .nav-pill.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(30, 58, 138, 0.22);
+    }
+
+    /* Container & Slides */
+    .container {
+      max-width: 1140px;
+      margin: 20px auto 84px;
+      padding: 0 20px;
+    }
+    .slide {
+      background: var(--surface);
+      border: 1px solid rgba(226, 232, 240, 0.95);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      padding: 40px 44px;
+      margin-bottom: 32px;
+      display: none;
+      animation: slideRise 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+      overflow: hidden;
+    }
+    .slide.active { display: block; }
+    body.scroll-mode .slide { display: block; }
+    body.scroll-mode .slide-footer-nav { display: none; }
+
+    @keyframes slideRise {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Hero Banner on Slide 1 */
+    .hero-banner {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 58%, #1d4ed8 100%);
+      color: #fff;
+      border-radius: 18px;
+      padding: 36px 38px;
+      margin-bottom: 28px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 16px 34px -10px rgba(30, 58, 138, 0.42);
+    }
+    .hero-banner::after {
+      content: "";
+      position: absolute;
+      right: -60px;
+      top: -60px;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(245, 158, 11, 0.24) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #fde68a;
+      font-size: 0.8rem;
+      font-weight: 800;
+      padding: 5px 13px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .hero-title {
+      font-size: 2.1rem;
+      font-weight: 900;
+      line-height: 1.28;
+      letter-spacing: -0.025em;
+      margin-bottom: 12px;
+    }
+    .hero-desc {
+      font-size: 1.02rem;
+      color: #dbeafe;
+      max-width: 780px;
+      margin-bottom: 22px;
+    }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+    }
+    .hero-stat-box {
+      background: rgba(15, 23, 42, 0.42);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 12px;
+      padding: 13px 16px;
+    }
+    .hero-stat-label { font-size: 0.78rem; color: #93c5fd; font-weight: 600; }
+    .hero-stat-val { font-size: 1.25rem; font-weight: 800; color: #fff; margin-top: 2px; }
+
+    /* Standard Slide Header */
+    .slide-header {
+      border-bottom: 2px solid var(--bg);
+      padding-bottom: 18px;
+      margin-bottom: 26px;
+    }
+    .part-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--blue-light);
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 0.78rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      letter-spacing: 0.02em;
+    }
+    .slide-title {
+      font-size: 1.82rem;
+      font-weight: 900;
+      color: var(--ink);
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+    .slide-subtitle {
+      font-size: 1rem;
+      color: var(--ink-muted);
+    }
+
+    /* Clickable Footnote Pill */
+    .fn {
+      display: inline-flex;
+      align-items: center;
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #93c5fd;
+      border-radius: 6px;
+      padding: 0 7px;
+      margin: 0 2px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      cursor: pointer;
+      vertical-align: baseline;
+      transition: all 0.15s ease;
+      box-shadow: 0 1px 2px rgba(37, 99, 235, 0.08);
+    }
+    .fn:hover {
+      background: #1d4ed8;
+      color: #fff;
+      border-color: #1d4ed8;
+      transform: translateY(-1px);
+    }
+    .hero-banner .fn {
+      background: rgba(255, 255, 255, 0.18);
+      color: #fde68a;
+      border-color: rgba(253, 230, 138, 0.5);
+    }
+    .hero-banner .fn:hover {
+      background: #f59e0b;
+      color: #0f172a;
+    }
+
+    /* Grid & Cards */
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 20px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; }
+
+    .card {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      transition: all 0.2s ease;
+      position: relative;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.1);
+      border-color: #cbd5e1;
+    }
+    .card-white { background: #ffffff; }
+    .card-top-accent { border-top: 4px solid var(--blue); }
+    .card-top-gold { border-top: 4px solid var(--gold-bright); }
+    .card-top-emerald { border-top: 4px solid var(--emerald); }
+
+    .card-header-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .icon-badge {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .icon-badge.gold {
+      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    }
+    .card h3 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.35;
+    }
+    .card p { font-size: 0.94rem; color: var(--ink-secondary); }
+
+    .analogy-box {
+      margin-top: 14px;
+      background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+      border-left: 4px solid var(--gold-bright);
+      padding: 11px 14px;
+      border-radius: 0 10px 10px 0;
+      font-size: 0.89rem;
+      color: #78350f;
+    }
+    .callout {
+      background: linear-gradient(135deg, #eff6ff 0%, #f8fafc 100%);
+      border: 1px solid var(--blue-border);
+      border-radius: var(--radius-md);
+      padding: 20px 24px;
+      margin-bottom: 24px;
+    }
+    .callout-title {
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 6px;
+      font-size: 1.05rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Interactive Checklist */
+    .checklist-panel {
+      background: linear-gradient(180deg, #f8fafc 0%, #eff6ff 100%);
+      border: 2px solid #bfdbfe;
+      border-radius: var(--radius-md);
+      padding: 24px;
+      margin-top: 26px;
+    }
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin: 12px 0 16px;
+    }
+    .preset-input {
+      padding: 9px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-family: inherit;
+      background: #fff;
+      min-width: 210px;
+    }
+    .preset-input:focus { outline: 2px solid var(--blue); border-color: transparent; }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 15px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 9px;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .check-item:hover { border-color: var(--blue); background: #f8fafc; }
+    .check-item input { margin-top: 4px; width: 18px; height: 18px; accent-color: var(--blue); cursor: pointer; }
+    .score-result {
+      margin-top: 16px;
+      padding: 16px 20px;
+      border-radius: 12px;
+      background: var(--navy);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .score-bar-track {
+      width: 100%;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .score-bar-fill {
+      height: 100%;
+      width: 60%;
+      background: linear-gradient(90deg, #38bdf8, #fbbf24);
+      transition: width 0.3s ease;
+    }
+
+    /* Info Toggle Switcher */
+    .toggle-tabs {
+      display: inline-flex;
+      background: var(--bg);
+      padding: 5px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 16px;
+      gap: 4px;
+    }
+    .toggle-tab {
+      padding: 9px 18px;
+      border-radius: 9px;
+      border: none;
+      background: transparent;
+      font-weight: 800;
+      font-size: 0.9rem;
+      font-family: inherit;
+      cursor: pointer;
+      color: var(--ink-muted);
+      transition: all 0.18s;
+    }
+    .toggle-tab.active {
+      background: #fff;
+      color: var(--navy);
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.08);
+    }
+
+    .site-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 12px;
+      padding: 6px 12px;
+      background: #fff;
+      border: 1px solid var(--blue-border);
+      border-radius: 8px;
+      color: var(--blue);
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 0.85rem;
+      transition: all 0.15s;
+    }
+    .site-link:hover { background: var(--blue); color: #fff; }
+
+    /* Simulators */
+    .sim-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    .slider-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .slider-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .slider-card label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.86rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--ink-secondary);
+    }
+    .slider-card label span:last-child { color: var(--blue); font-weight: 800; }
+    .slider-card input[type="range"] { width: 100%; accent-color: var(--blue); cursor: pointer; }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .kpi-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+    .kpi-label { font-size: 0.8rem; color: var(--ink-muted); font-weight: 600; }
+    .kpi-val { font-size: 1.2rem; font-weight: 900; margin-top: 4px; }
+
+    /* Mr. Market Game */
+    .mm-arena {
+      background: #fff;
+      border: 2px solid #cbd5e1;
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .mm-hud {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      background: var(--navy-dark);
+      color: #fff;
+      padding: 14px 16px;
+      border-radius: 12px;
+      margin-bottom: 16px;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+    .mm-hud span strong { color: #fbbf24; }
+    .mm-speech {
+      padding: 16px 18px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #fefce8 0%, #fef3c7 100%);
+      border: 1px solid #fcd34d;
+      margin-bottom: 16px;
+    }
+    .mm-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+    /* Market Thermometer */
+    .thermo-wrap { margin: 18px 0 12px; }
+    .thermo-bar {
+      height: 16px;
+      background: linear-gradient(90deg, #2563eb 0%, #10b981 42%, #f59e0b 72%, #ef4444 100%);
+      border-radius: 999px;
+      position: relative;
+      box-shadow: inset 0 2px 4px rgba(0,0,0,0.15);
+    }
+    .thermo-pin {
+      position: absolute;
+      top: -7px;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: #fff;
+      border: 4px solid var(--navy-dark);
+      transform: translateX(-50%);
+      box-shadow: 0 3px 8px rgba(0,0,0,0.25);
+    }
+    .thermo-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+      font-weight: 700;
+      margin-top: 8px;
+    }
+
+    /* Comparison Table */
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 22px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      background: #fff;
+    }
+    th, td {
+      padding: 14px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+    }
+    tr:last-child td { border-bottom: none; }
+    tr:nth-child(even) td { background: #f8fafc; }
+
+    /* Quiz */
+    .quiz-card {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    .quiz-q-title { font-size: 1.02rem; font-weight: 800; color: var(--ink); margin-bottom: 10px; }
+    .quiz-opt {
+      display: block;
+      width: 100%;
+      text-align: left;
+      padding: 11px 15px;
+      margin-top: 8px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      background: #fff;
+      cursor: pointer;
+      font-size: 0.92rem;
+      font-weight: 600;
+      font-family: inherit;
+      transition: all 0.15s ease;
+    }
+    .quiz-opt:hover:not(:disabled) { border-color: var(--blue); background: #eff6ff; }
+    .quiz-opt.correct { background: var(--emerald-light); border-color: var(--emerald); color: #065f46; font-weight: 800; }
+    .quiz-opt.wrong { background: var(--rose-light); border-color: var(--rose); color: #991b1b; }
+    .quiz-exp {
+      margin-top: 12px;
+      padding: 12px 14px;
+      background: #fff;
+      border-left: 4px solid var(--blue);
+      border-radius: 0 10px 10px 0;
+      font-size: 0.89rem;
+      color: var(--ink-secondary);
+      display: none;
+    }
+
+    /* Slide Footer Navigation */
+    .slide-footer-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 26px;
+      padding: 16px 22px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.6);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 250;
+      padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: #fff;
+      border-radius: 20px;
+      max-width: 700px;
+      width: 100%;
+      max-height: 85vh;
+      overflow-y: auto;
+      padding: 28px;
+      box-shadow: var(--shadow-lg);
+      animation: slideRise 0.22s ease;
+    }
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid var(--bg);
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+    }
+    .close-btn {
+      background: var(--bg);
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      font-weight: 800;
+      color: var(--ink-secondary);
+    }
+    .close-btn:hover { background: #e2e8f0; }
+    .glossary-item {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px 17px;
+      margin-bottom: 12px;
+      background: var(--surface-soft);
+    }
+
+    @media (max-width: 680px) {
+      .slide { padding: 24px 18px; }
+      .hero-banner { padding: 24px 20px; }
+      .hero-title { font-size: 1.55rem; }
+      .slide-title { font-size: 1.42rem; }
+      .kpi-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon">📈</span>
+      <span>워렌 버핏 투자 철학 & 2027 한·미 증시 전망</span>
+      <span class="brand-badge">완전판</span>
+    </div>
+    <div class="controls">
+      <button class="btn btn-primary" id="btnSlideMode" onclick="setMode('slide')">🎞️ 발표 슬라이드 모드</button>
+      <button class="btn" id="btnScrollMode" onclick="setMode('scroll')">📜 전체 읽기 모드</button>
+      <button class="btn btn-gold" onclick="openGlossary()">📖 용어 주석 사전 (22개)</button>
+    </div>
+  </header>
+
+  <div class="progress-track"><div class="progress-fill" id="progressBar"></div></div>
+
+  <!-- Quick Slide Pills -->
+  <nav class="slide-pills-wrap" id="slideNavBar"></nav>
+
+  <main class="container">
+
+    <!-- SLIDE 1 -->
+    <section class="slide active" data-title="1. 오프닝 & 버핏의 유산">
+      <div class="hero-banner">
+        <div class="hero-eyebrow">🕯️ 오마하의 현인 (1930 ~ 2026) · 평생의 투자 지혜</div>
+        <h1 class="hero-title">워렌 버핏의 평생 투자 법칙과<br/>2027년 한·미 주식시장 전망</h1>
+        <p class="hero-desc">파란색 <span class="fn" onclick="showFn(1)">[주석 1]</span> 번호를 클릭하면 중학생도 단번에 이해하는 비유와 실제 사례 카드가 열립니다. 키보드 좌우 화살표(← / →)로도 슬라이드를 넘길 수 있습니다.</p>
+        <div class="hero-stats">
+          <div class="hero-stat-box">
+            <div class="hero-stat-label">60년 연평균 복리 수익률</div>
+            <div class="hero-stat-val">약 19.9% (S&P500의 2배)</div>
+          </div>
+          <div class="hero-stat-box">
+            <div class="hero-stat-label">버크셔 해서웨이 기업 가치</div>
+            <div class="hero-stat-val">약 1조 2,000억 달러</div>
+          </div>
+          <div class="hero-stat-box">
+            <div class="hero-stat-label">투자 핵심 무기</div>
+            <div class="hero-stat-val">경제적 해자 + 안전마진</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout">
+        <div class="callout-title">🏛️ 작은 방직공장에서 세계 최고의 투자 제국까지</div>
+        <p>1965년 작은 방직공장이던 <strong>버크셔 해서웨이</strong>를 인수한 뒤 약 60년 동안 <span class="fn" onclick="showFn(7)">[주석 7] 복리 효과</span>를 극대화하며 거대 기업으로 키웠습니다. 2025년 말 후계자 그렉 에이벨(Greg Abel)에게 CEO 자리를 물려주고 2026년 12월 향년 96세로 영면에 들기까지, 그가 평생 지킨 <strong>단순하고 단단한 투자 원칙</strong>은 2027년 이후에도 모든 투자자의 나침반이 됩니다.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card card-top-accent">
+          <div class="card-header-row">
+            <span class="icon-badge">01</span>
+            <h3>주식은 종이가 아니라 '가게 지분'</h3>
+          </div>
+          <p>주식 투자는 화면 속 그래프를 맞히는 도박이 아니라, 훌륭한 회사의 공동 주인이 되는 <span class="fn" onclick="showFn(1)">[주석 1] 가치투자</span>입니다.</p>
+          <div class="analogy-box">💡 <strong>중학생 비유:</strong> 매일 손님이 줄 서는 학교 앞 떡볶이 가게의 지분 10%를 사서, 매년 이익을 나눠 갖는 것과 같아요!</div>
+        </div>
+        <div class="card card-top-gold">
+          <div class="card-header-row">
+            <span class="icon-badge gold">02</span>
+            <h3>제1원칙: 절대 돈을 잃지 마라</h3>
+          </div>
+          <p>100만 원에서 50%를 잃어 50만 원이 되면 본전을 회복하려면 <strong>100%</strong>를 벌어야 합니다. 그래서 <span class="fn" onclick="showFn(3)">[주석 3] 안전마진</span>이 필수입니다.</p>
+          <div class="analogy-box">💡 <strong>중학생 비유:</strong> 10톤 트럭이 지나갈 다리를 지을 때 10톤에 딱 맞추지 않고 30톤까지 버티도록 짓는 여유 공간이에요.</div>
+        </div>
+        <div class="card card-top-emerald">
+          <div class="card-header-row">
+            <span class="icon-badge">03</span>
+            <h3>IQ보다 중요한 '감정 통제'</h3>
+          </div>
+          <p>버핏은 "투자는 IQ 160이 IQ 130을 이기는 게임이 아니라, 감정을 다스리고 원칙을 지키는 사람이 이기는 게임"이라고 말했습니다.</p>
+          <div class="analogy-box">💡 <strong>중학생 비유:</strong> 시험 기간에 친구들이 우르르 몰려간다고 따라가지 않고 내 공부 계획을 지키는 뚝심과 같습니다.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2 -->
+    <section class="slide" data-title="2. 평생 투자 법칙 6가지">
+      <div class="slide-header">
+        <span class="part-badge">PART 1 · 워렌 버핏의 6대 황금 투자 원칙</span>
+        <h2 class="slide-title">시대가 변해도 흔들리지 않는 6가지 투자 법칙</h2>
+        <p class="slide-subtitle">인공지능(AI) 시대에도, 2027년 한·미 주식시장에서도 똑같이 적용되는 핵심 기준입니다.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card card-white card-top-accent">
+          <div class="card-header-row">
+            <span class="icon-badge">1</span>
+            <h3><span class="fn" onclick="showFn(2)">[주석 2] 내재가치</span>보다 훨씬 싸게 사라</h3>
+          </div>
+          <p>기업이 앞으로 벌어들일 진짜 몸값(내재가치)을 먼저 계산한 뒤, 시장 가격(주가)이 그보다 훨씬 저렴할 때만 지갑을 엽니다.</p>
+          <div class="analogy-box">🏷️ <strong>비유:</strong> 1만 원짜리 지폐를 6,000원에 살 수 있는 바겐세일 기회만 골라 잡는 것입니다.</div>
+        </div>
+        <div class="card card-white card-top-accent">
+          <div class="card-header-row">
+            <span class="icon-badge">2</span>
+            <h3>깊은 <span class="fn" onclick="showFn(4)">[주석 4] 경제적 해자</span>를 가진 성을 골라라</h3>
+          </div>
+          <p>옛날 성 주위에 깊은 물웅덩이를 파서 적을 막았듯, 경쟁사가 쉽게 따라올 수 없는 독점적 강점이 있어야 합니다.</p>
+          <div class="analogy-box">🏰 <strong>비유:</strong> 높은 <span class="fn" onclick="showFn(5)">[주석 5] 전환 비용</span>이나 강력한 <span class="fn" onclick="showFn(6)">[주석 6] 가격 결정력</span> 덕분에 소비자가 떠나지 않는 브랜드입니다.</div>
+        </div>
+        <div class="card card-white card-top-gold">
+          <div class="card-header-row">
+            <span class="icon-badge gold">3</span>
+            <h3>내 <span class="fn" onclick="showFn(8)">[주석 8] 능력 범위</span> 안에서만 투자하라</h3>
+          </div>
+          <p>아무리 유행하는 첨단 기술주라도 내가 그 회사의 돈 버는 구조를 설명할 수 없다면 과감히 "패스"합니다.</p>
+          <div class="analogy-box">⭕ <strong>비유:</strong> 내가 잘 아는 원의 크기가 작아도 괜찮습니다. 중요한 건 원의 경계선 밖으로 나가지 않는 것입니다.</div>
+        </div>
+        <div class="card card-white card-top-gold">
+          <div class="card-header-row">
+            <span class="icon-badge gold">4</span>
+            <h3><span class="fn" onclick="showFn(9)">[주석 9] 미스터 마켓</span>을 하인으로 부려라</h3>
+          </div>
+          <p>매일 기분에 따라 터무니없는 가격을 부르는 시장(미스터 마켓)의 변덕에 휘둘리지 말고, 그가 우울해서 헐값에 내놓을 때만 사세요.</p>
+          <div class="analogy-box">🎭 <strong>비유:</strong> 감정 기복이 심한 동업자가 매일 다른 가격을 외칠 때, 싸게 판다고 할 때만 사고 비싸게 살 때는 무시하는 전략입니다.</div>
+        </div>
+        <div class="card card-white card-top-emerald">
+          <div class="card-header-row">
+            <span class="icon-badge">5</span>
+            <h3>남들이 공포에 떨 때 <span class="fn" onclick="showFn(10)">[주석 10] 역발상 투자</span>하라</h3>
+          </div>
+          <p>경제 위기 뉴스가 쏟아져 모두가 주식을 내던질 때가 오히려 훌륭한 기업을 헐값에 살 수 있는 최고의 기회입니다.</p>
+          <div class="analogy-box">☂️ <strong>비유:</strong> 비가 억수같이 쏟아질 때 우산 가게를 헐값에 사두었다가, 맑은 날 제값에 파는 것과 같습니다.</div>
+        </div>
+        <div class="card card-white card-top-emerald">
+          <div class="card-header-row">
+            <span class="icon-badge">6</span>
+            <h3>10년 보유할 주식이 아니면 10분도 갖지 마라</h3>
+          </div>
+          <p>좋은 기업을 샀다면 매일 주가 창을 들여다보지 말고, 기업이 이익을 재투자해 눈덩이를 키우도록 시간을 선물하세요.</p>
+          <div class="analogy-box">⛄ <strong>비유:</strong> 젖은 눈덩이를 아주 긴 언덕에서 굴리면 처음엔 작아도 나중엔 집채만 해지는 복리의 마법입니다.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3 -->
+    <section class="slide" data-title="3. 기업 가치 선구안 훈련">
+      <div class="slide-header">
+        <span class="part-badge">PART 2-1 · 좋은 기업을 알아보는 '눈(선구안)' 키우기</span>
+        <h2 class="slide-title">재무제표 숫자보다 먼저 길러야 할 4가지 관찰 훈련</h2>
+        <p class="slide-subtitle">타고난 천재성이 아니라, 일상 속 질문 습관으로 기업을 보는 눈을 키울 수 있습니다.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header-row">
+            <span class="icon-badge">01</span>
+            <h3>생활 속 '소비자 탐정' 놀이하기</h3>
+          </div>
+          <p>내가 용돈을 가장 아깝지 않게 쓰는 곳, 친구들이 줄 서서 사는 제품, 한 번 쓰면 다른 앱·브랜드로 절대 안 바꾸는 기업을 관찰하세요.</p>
+        </div>
+        <div class="card">
+          <div class="card-header-row">
+            <span class="icon-badge">02</span>
+            <h3>'10년 생존' 3가지 해자 질문 던지기</h3>
+          </div>
+          <p>① 가격을 10% 올려도 계속 살까? (가격 결정력)<br/>② 다른 제품으로 갈아타기 귀찮을까? (전환 비용)<br/>③ 큰돈을 들여 경쟁사를 차려도 이기기 힘들까? (진입 장벽)</p>
+        </div>
+        <div class="card">
+          <div class="card-header-row">
+            <span class="icon-badge">03</span>
+            <h3>주식을 '가게 통째로 인수'한다고 상상하기</h3>
+          </div>
+          <p>오늘 주가가 100원 올랐는지보다, 내가 이 회사의 사장님이 된다면 1년 순수익이 꾸준하고 빚이 적은지 따져보게 됩니다.</p>
+        </div>
+        <div class="card">
+          <div class="card-header-row">
+            <span class="icon-badge">04</span>
+            <h3>초등학생도 이해할 '3줄 투자 일기' 쓰기</h3>
+          </div>
+          <p>"이 회사는 무엇을 팔아 돈을 벌고, 왜 1등인가?"를 3줄로 쉽게 설명할 수 없다면 내 능력 범위 밖의 기업입니다.</p>
+        </div>
+      </div>
+
+      <!-- Interactive 5-Step Checklist -->
+      <div class="checklist-panel">
+        <h3 style="font-size: 1.15rem; font-weight: 800; color: var(--navy);">🔍 실전 체험: 버핏의 5단계 기업 선구안 셀프 체크리스트</h3>
+        <div class="preset-row">
+          <input type="text" id="companyInput" class="preset-input" placeholder="기업 이름 입력 (예: 애플, 삼성전자)" value="내가 관심 있는 기업" oninput="calcScore()" />
+          <button class="btn" onclick="setPreset('코카콜라', [true, true, true, true, true])">🥤 예시: 코카콜라</button>
+          <button class="btn" onclick="setPreset('반짝 유행 테마주', [false, false, false, false, false])">🎢 예시: 반짝 유행 테마주</button>
+        </div>
+
+        <label class="check-item"><input type="checkbox" class="s-chk" onchange="calcScore()" checked /> <span><strong>1단계 (이해도):</strong> 이 회사가 어떻게 돈을 버는지 초등학생에게 3줄로 설명할 수 있다.</span></label>
+        <label class="check-item"><input type="checkbox" class="s-chk" onchange="calcScore()" checked /> <span><strong>2단계 (해자):</strong> 가격을 조금 올려도 고객이 다른 경쟁사로 쉽게 갈아타지 못한다.</span></label>
+        <label class="check-item"><input type="checkbox" class="s-chk" onchange="calcScore()" checked /> <span><strong>3단계 (10년 생존):</strong> 10년 뒤에도 사람들이 이 회사의 제품이나 서비스를 계속 쓸 것이다.</span></label>
+        <label class="check-item"><input type="checkbox" class="s-chk" onchange="calcScore()" /> <span><strong>4단계 (재무 건전성):</strong> 최근 5년간 꾸준히 흑자를 내고 있으며 부채가 과도하지 않다.</span></label>
+        <label class="check-item"><input type="checkbox" class="s-chk" onchange="calcScore()" /> <span><strong>5단계 (가격 매력):</strong> 현재 주가가 기업의 진짜 가치(내재가치)보다 비싸지 않고 적정하다.</span></label>
+
+        <div class="score-result">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+            <strong id="scoreTitle" style="font-size: 1.05rem;">내가 관심 있는 기업 진단 점수: 60점 / 100점</strong>
+            <span id="scoreBadge" style="background: rgba(255,255,255,0.16); padding: 3px 10px; border-radius: 999px; font-size: 0.82rem;">기본기 양호</span>
+          </div>
+          <div class="score-bar-track"><div class="score-bar-fill" id="scoreBarFill"></div></div>
+          <p id="scoreDesc" style="font-size: 0.9rem; color: #dbeafe;">재무제표와 현재 주가(안전마진)만 마저 확인하면 훌륭한 후보입니다!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4 -->
+    <section class="slide" data-title="4. 이성적 판단력 훈련">
+      <div class="slide-header">
+        <span class="part-badge">PART 2-2 · 공포 속에서 매수하는 '이성적인 판단력' 키우기</span>
+        <h2 class="slide-title">폭락장에서도 흔들리지 않는 멘탈 근육 훈련법 4가지</h2>
+        <p class="slide-subtitle">주가가 폭락하면 뇌는 '도망쳐!'라는 본능을 켭니다. 의지력 대신 시스템으로 이성을 지키세요.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card card-white card-top-accent">
+          <div class="card-header-row">
+            <span class="icon-badge">01</span>
+            <h3>평온한 날 '바겐세일 쇼핑 리스트' 미리 적기</h3>
+          </div>
+          <p>폭락장이 온 뒤에 뉴스를 보며 고민하면 공포 때문에 절대 매수 버튼이 눌리지 않습니다. 시장이 조용할 때 미리 분석한 우량주의 <strong>목표 매수가</strong>를 노트에 적어두세요.</p>
+          <div class="analogy-box">🛒 <strong>비유:</strong> 마트에 가기 전 '세일하면 살 목록'을 적어두면, 갑자기 타임세일 종이 울려도 당황하지 않고 장바구니에 담을 수 있습니다.</div>
+        </div>
+        <div class="card card-white card-top-gold">
+          <div class="card-header-row">
+            <span class="icon-badge gold">02</span>
+            <h3>오마하식 '정보 다이어트' 실천하기</h3>
+          </div>
+          <p>버핏은 뉴욕 월스트리트가 아닌 조용한 도시 오마하에 살며 책상에 실시간 주가 모니터조차 두지 않았습니다. 자극적인 공포 뉴스와 1분 단위 시세판을 멀리하세요.</p>
+          <div class="analogy-box">📵 <strong>비유:</strong> 체중계에 10분마다 올라가면 스트레스를 받지만, 한 달에 한 번 재면 건강한 습관에 집중할 수 있습니다.</div>
+        </div>
+        <div class="card card-white card-top-emerald">
+          <div class="card-header-row">
+            <span class="icon-badge">03</span>
+            <h3>항상 '현금 20~30% 안전벨트' 매고 있기</h3>
+          </div>
+          <p>버크셔 해서웨이가 막대한 현금을 쥐고 기회를 기다렸듯, 계좌에 항상 여유 현금이 있어야 폭락장을 두려움이 아닌 <strong>할인 쇼핑 기회</strong>로 맞이할 수 있습니다.</p>
+          <div class="analogy-box">💺 <strong>비유:</strong> 급브레이크(폭락장)가 밟혀도 안전벨트(현금)를 맨 사람은 다치지 않고 오히려 다음 출발을 준비합니다.</div>
+        </div>
+        <div class="card card-white card-top-accent">
+          <div class="card-header-row">
+            <span class="icon-badge">04</span>
+            <h3>버핏의 '5년 휴장 테스트' 적용하기</h3>
+          </div>
+          <p>주가가 20% 떨어져 불안할 때는 스스로에게 물어보세요. <em>"내일 주식시장이 문을 닫아 5년간 거래할 수 없게 되어도, 나는 이 회사의 주인인 것이 기쁠까?"</em></p>
+          <div class="analogy-box">🔒 <strong>비유:</strong> 회사의 장사가 여전히 잘된다면, 주가 하락은 재산 손실이 아니라 변덕쟁이 시장이 붙인 임시 가격표일 뿐입니다.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5 -->
+    <section class="slide" data-title="5. 객관적 기업 정보 사이트">
+      <div class="slide-header">
+        <span class="part-badge">PART 3 · 소문이 아닌 팩트로 검증하는 방법</span>
+        <h2 class="slide-title">객관적인 기업 정보 확인 사이트 & 중학생 3분 검색법</h2>
+        <p class="slide-subtitle">유튜브 카더라 통신 대신, 공식 <span class="fn" onclick="showFn(18)">[주석 18] 공시</span>와 <span class="fn" onclick="showFn(20)">[주석 20] 재무제표</span>를 직접 확인하는 습관을 길러보세요.</p>
+      </div>
+
+      <div class="toggle-tabs">
+        <button class="toggle-tab active" id="tabFact" onclick="switchInfoTab('fact')">✅ 버핏식 공시·팩트 체크 (추천)</button>
+        <button class="toggle-tab" id="tabRumor" onclick="switchInfoTab('rumor')">❌ 소문·단기 차트 의존 (위험)</button>
+      </div>
+      <div id="infoTabContent" class="callout" style="margin-bottom: 24px;"></div>
+
+      <div class="grid-2">
+        <div>
+          <h3 style="margin-bottom: 12px; color: var(--navy); font-weight: 800;">🇰🇷 한국 기업 정보 확인 필수 사이트</h3>
+          <div class="card card-top-accent" style="margin-bottom: 14px;">
+            <h3>1. 금융감독원 전자공시시스템 (DART)</h3>
+            <p>대한민국 모든 상장 기업의 공식 성적표인 <span class="fn" onclick="showFn(19)">[주석 19] 사업보고서</span>, 매출, 부채, 주요 계약 내용을 가장 정확하게 확인하는 국가 공식 사이트입니다.</p>
+            <a class="site-link" href="https://dart.fss.or.kr" target="_blank" rel="noopener">🔗 dart.fss.or.kr 바로가기 ↗</a>
+          </div>
+          <div class="card card-top-accent" style="margin-bottom: 14px;">
+            <h3>2. 한국거래소 기업공시채널 (KIND) & SEIBro</h3>
+            <p>기업의 배당금 지급 내역, 자사주 소각 등 주주환원 정책과 상장 관련 공식 공시를 한눈에 조회할 수 있습니다.</p>
+            <a class="site-link" href="https://kind.krx.co.kr" target="_blank" rel="noopener">🔗 kind.krx.co.kr 바로가기 ↗</a>
+          </div>
+          <div class="card card-top-accent">
+            <h3>3. 네이버 페이 증권 (기업현황 탭)</h3>
+            <p>초보자가 최근 3~5년 매출액, <span class="fn" onclick="showFn(21)">[주석 21] 영업이익률</span>, <span class="fn" onclick="showFn(22)">[주석 22] 부채비율</span>, PER·PBR 표를 가장 쉽고 깔끔하게 볼 수 있습니다.</p>
+            <a class="site-link" href="https://finance.naver.com" target="_blank" rel="noopener">🔗 finance.naver.com 바로가기 ↗</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="margin-bottom: 12px; color: var(--gold); font-weight: 800;">🇺🇸 미국 기업 & 대가 포트폴리오 사이트</h3>
+          <div class="card card-top-gold" style="margin-bottom: 14px;">
+            <h3>1. 미국 증권거래위원회 (SEC EDGAR)</h3>
+            <p>미국 상장 기업의 공식 연간 사업보고서(10-K)와 분기 보고서(10-Q), 그리고 버크셔 해서웨이의 보유 종목 보고서(13F) 원본이 올라오는 곳입니다.</p>
+            <a class="site-link" href="https://www.sec.gov/edgar" target="_blank" rel="noopener">🔗 sec.gov/edgar 바로가기 ↗</a>
+          </div>
+          <div class="card card-top-gold" style="margin-bottom: 14px;">
+            <h3>2. 매크로트렌즈 (Macrotrends) & 야후 파이낸스</h3>
+            <p>미국 기업의 <strong>10년 이상 장기 매출·순이익 그래프</strong>가 계단처럼 우상향하는지 시각적으로 한눈에 확인하기 좋습니다.</p>
+            <a class="site-link" href="https://www.macrotrends.net" target="_blank" rel="noopener">🔗 macrotrends.net 바로가기 ↗</a>
+          </div>
+          <div class="card card-top-gold">
+            <h3>3. 데이터로마 (Dataroma)</h3>
+            <p>워렌 버핏(버크셔 해서웨이)을 비롯한 세계적인 가치투자 대가들이 현재 어떤 미국 주식을 사고팔았는지 무료로 요약해 보여줍니다.</p>
+            <a class="site-link" href="https://www.dataroma.com" target="_blank" rel="noopener">🔗 dataroma.com 바로가기 ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="analogy-box" style="margin-top: 20px;">
+        ⏱️ <strong>중학생 3분 검색법:</strong> ① 네이버 증권/야후 파이낸스에서 기업 검색 → ② 최근 5년간 <strong>매출과 영업이익이 꾸준히 늘었는지</strong> 확인 → ③ <strong>부채비율(100% 이하 양호)</strong>과 <strong>영업이익률(10% 이상 우수)</strong> 체크 → ④ DART/10-K 보고서에서 "이 회사가 뭘 팔아서 돈 버는지" 첫 페이지만 읽어보기!
+      </div>
+    </section>
+
+    <!-- SLIDE 6 -->
+    <section class="slide" data-title="6. 복리 & 미스터 마켓 체험">
+      <div class="slide-header">
+        <span class="part-badge">PART 4 · 직접 숫자를 움직여보는 인터랙티브 체험관</span>
+        <h2 class="slide-title">복리 눈덩이 시뮬레이터 & 변덕쟁이 미스터 마켓 게임</h2>
+        <p class="slide-subtitle">슬라이더를 조절하고 직접 매수·매도 결정을 내리며 버핏의 원리를 몸으로 익혀보세요.</p>
+      </div>
+
+      <!-- Simulator 1: Compound Interest -->
+      <div class="sim-box">
+        <h3 style="margin-bottom: 14px; font-weight: 800; color: var(--navy);">⛄ 체험 1. 복리 눈덩이 시뮬레이터 (원금 vs 복리 자산)</h3>
+        <div class="slider-grid">
+          <div class="slider-card">
+            <label><span>시작 돈 (초기 자본)</span><span id="lblInit">100만 원</span></label>
+            <input type="range" id="rngInit" min="0" max="2000" step="50" value="100" oninput="updateCompound()" />
+          </div>
+          <div class="slider-card">
+            <label><span>매달 모으는 용돈/저축</span><span id="lblMonthly">10만 원</span></label>
+            <input type="range" id="rngMonthly" min="5" max="200" step="5" value="10" oninput="updateCompound()" />
+          </div>
+          <div class="slider-card">
+            <label><span>연평균 수익률</span><span id="lblRate">10%</span></label>
+            <input type="range" id="rngRate" min="2" max="20" step="1" value="10" oninput="updateCompound()" />
+          </div>
+          <div class="slider-card">
+            <label><span>굴리는 기간</span><span id="lblYears">30년</span></label>
+            <input type="range" id="rngYears" min="5" max="50" step="1" value="30" oninput="updateCompound()" />
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-label">내가 넣은 총 원금 (단순 저축)</div>
+            <div class="kpi-val" style="color: #64748b;" id="valPrincipal">3,700만 원</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">복리로 불어난 최종 자산</div>
+            <div class="kpi-val" style="color: #059669;" id="valTotal">2억 2,605만 원</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">이자가 벌어준 수익 (원금 대비)</div>
+            <div class="kpi-val" style="color: #d97706;" id="valGain">+1억 8,905만 원 (6.1배)</div>
+          </div>
+        </div>
+
+        <svg id="compoundSvg" viewBox="0 0 720 225" style="width: 100%; height: 225px; background: #fff; border: 1px solid var(--border); border-radius: 12px;"></svg>
+      </div>
+
+      <!-- Simulator 2: Mr. Market Game -->
+      <div class="sim-box" style="margin-bottom: 0;">
+        <h3 style="margin-bottom: 8px; font-weight: 800; color: var(--navy);">🎭 체험 2. 변덕쟁이 미스터 마켓 이기기 미니게임</h3>
+        <p style="font-size: 0.92rem; color: var(--ink-muted); margin-bottom: 14px;">이 기업의 진짜 가치(<span class="fn" onclick="showFn(2)">[주석 2] 내재가치</span>)는 <strong>1주당 10,000원</strong>으로 변함이 없습니다. 매일 기분에 따라 다른 가격을 부르는 미스터 마켓을 상대로 현명하게 거래해 보세요!</p>
+        <div class="mm-arena">
+          <div class="mm-hud">
+            <span>📅 진행: <strong id="mmDay">1일차 / 7일차</strong></span>
+            <span>💵 보유 현금: <strong id="mmCash">50,000원</strong></span>
+            <span>📈 보유 주식: <strong id="mmShares">0주</strong></span>
+            <span>🏆 총 평가자산: <strong id="mmTotal">50,000원</strong></span>
+          </div>
+          <div class="mm-speech">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
+              <strong id="mmMood" style="font-size: 1.02rem; color: #78350f;">😰 공포에 질린 미스터 마켓:</strong>
+              <span id="mmTag" style="background:#fff; padding:3px 10px; border-radius:999px; font-size:0.8rem; font-weight:800; color:#1d4ed8;">내재가치(10,000원) 대비 40% 할인!</span>
+            </div>
+            <p id="mmMsg" style="margin-top: 8px; color: #451a03;">"경제 뉴스가 너무 무서워요! 어제까지 10,000원 하던 이 회사 주식, 제발 <strong>6,000원</strong>에라도 가져가세요!"</p>
+          </div>
+          <div class="mm-actions" id="mmButtons">
+            <button class="btn btn-primary" onclick="mmAct('buy')">🛒 1주 매수하기 (싸게 사기)</button>
+            <button class="btn" onclick="mmAct('hold')">☕ 그냥 지켜보기 (관망)</button>
+            <button class="btn btn-gold" onclick="mmAct('sell')">💰 1주 매도하기 (비싸게 팔기)</button>
+          </div>
+          <div id="mmFeedback" style="margin-top: 14px; font-size: 0.92rem; font-weight: 700; color: var(--navy);"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 7 -->
+    <section class="slide" data-title="7. 2027년 한·미 증시 예측">
+      <div class="slide-header">
+        <span class="part-badge">PART 5 · 버핏의 체온계로 진단한 2027년 시장 전망</span>
+        <h2 class="slide-title">2027년 미국 S&P 500 vs 한국 KOSPI 시장 체온과 대응 전략</h2>
+        <p class="slide-subtitle">버핏의 핵심 지표인 <span class="fn" onclick="showFn(11)">[주석 11] 버핏 지수</span>, <span class="fn" onclick="showFn(12)">[주석 12] PER</span>, <span class="fn" onclick="showFn(13)">[주석 13] PBR</span>로 양국 시장을 비교합니다.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card card-white card-top-gold">
+          <span class="part-badge" style="background: var(--rose-light); color: #991b1b;">🇺🇸 미국 증시 (S&P 500): 고온 경계 구간</span>
+          <h3 style="margin-top: 6px;">버핏 지수 약 205% · AI 대형주 기대감 선반영</h3>
+          <div class="thermo-wrap">
+            <div class="thermo-bar"><div class="thermo-pin" style="left: 84%;"></div></div>
+            <div class="thermo-labels"><span>저평가 (70%)</span><span>적정 (100%)</span><span>과열 주의 (200%+)</span></div>
+          </div>
+          <p>미국 빅테크 기업들의 압도적 해자는 여전하지만, 시장 전체 가격이 미래 이익까지 미리 끌어다 쓴 높은 체온(고PER) 상태입니다.</p>
+          <div class="analogy-box">🧭 <strong>2027 버핏식 전략:</strong> 남들 따라 추격 매수하기보다 <strong>현금 비중(20~30%)을 유지</strong>하고, 변동성 조정으로 안전마진이 생길 때만 우량주를 분할 매수하세요.</div>
+        </div>
+
+        <div class="card card-white card-top-accent">
+          <span class="part-badge" style="background: var(--blue-light); color: var(--navy);">🇰🇷 한국 증시 (KOSPI): 저온 가치 구간</span>
+          <h3 style="margin-top: 6px;">버핏 지수 약 95% · PBR 1배 미만 & 주주환원 확대</h3>
+          <div class="thermo-wrap">
+            <div class="thermo-bar"><div class="thermo-pin" style="left: 32%;"></div></div>
+            <div class="thermo-labels"><span>저평가 (70%)</span><span>적정 (100%)</span><span>과열 주의 (200%+)</span></div>
+          </div>
+          <p><span class="fn" onclick="showFn(14)">[주석 14] 코리아 디스카운트</span> 해소 정책과 배당·자사주 소각 등 <span class="fn" onclick="showFn(15)">[주석 15] 주주환원</span>이 강화되며 저평가 매력이 부각되고 있습니다.</p>
+          <div class="analogy-box">🧭 <strong>2027 버핏식 전략:</strong> 단순히 주가만 싼 <span class="fn" onclick="showFn(16)">[주석 16] 가치 함정</span>을 피하고, 실제 현금을 잘 벌면서 배당을 늘리는 <strong>1등 우량주</strong>만 엄선하세요.</div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 22%;">비교 항목</th>
+              <th style="width: 39%;">🇺🇸 미국 주식시장 (2027 전망)</th>
+              <th style="width: 39%;">🇰🇷 한국 주식시장 (2027 전망)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>시장 체온 (버핏 지수)</strong></td>
+              <td>약 205% (역사적 고점권 · 과열 주의)</td>
+              <td>약 95% (적정~저평가 구간)</td>
+            </tr>
+            <tr>
+              <td><strong>핵심 강점 (해자)</strong></td>
+              <td>글로벌 AI·플랫폼 독점력, 높은 자기자본이익률(<span class="fn" onclick="showFn(17)">[주석 17] ROE</span>)</td>
+              <td>반도체·전력기기·방산 등 제조 경쟁력 및 저PBR 개선</td>
+            </tr>
+            <tr>
+              <td><strong>가장 조심할 위험</strong></td>
+              <td>AI 수익화 지연 시 고평가 기술주의 급격한 가격 조정</td>
+              <td>성장 멈춘 기업의 '가치 함정' 및 수출 경기 변동</td>
+            </tr>
+            <tr>
+              <td><strong>버핏 원칙 적용법</strong></td>
+              <td>현금 안전벨트 확보 후 폭락장 쇼핑 리스트 대기</td>
+              <td>주주환원(배당·자사주 소각)을 실제로 실행하는 1등 기업 선별</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SLIDE 8 -->
+    <section class="slide" data-title="8. 마무리 청중 퀴즈">
+      <div class="slide-header">
+        <span class="part-badge">PART 6 · 배운 내용 확인하기</span>
+        <h2 class="slide-title">워렌 버핏 투자 철학 & 2027 증시 전망 마무리 퀴즈</h2>
+        <p class="slide-subtitle">발표를 듣고 핵심 내용을 잘 이해했는지 5문제로 테스트해 보세요! <strong id="quizScoreText" style="color: var(--blue);"></strong></p>
+      </div>
+
+      <div id="quizContainer"></div>
+
+      <div class="callout" style="margin-top: 24px; margin-bottom: 0;">
+        <div class="callout-title">🎓 오늘 발표의 한 줄 핵심 요약</div>
+        <p><strong>"평소에는 생활 속 관찰과 공식 사이트(DART·SEC)로 '좋은 가게'를 골라 적정 가격표를 적어두고, 시장이 공포에 떨 때는 미리 준비한 현금으로 침착하게 그 가게의 주인이 되어라!"</strong></p>
+      </div>
+    </section>
+
+    <!-- Slide Bottom Prev/Next Navigation -->
+    <div class="slide-footer-nav">
+      <button class="btn" id="btnPrev" onclick="changeSlide(-1)">⬅️ 이전 슬라이드</button>
+      <span id="slideCounter" style="font-weight: 800; color: var(--navy);">1 / 8</span>
+      <button class="btn btn-primary" id="btnNext" onclick="changeSlide(1)">다음 슬라이드 ➡️</button>
+    </div>
+
+  </main>
+
+  <!-- Footnote & Glossary Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" onclick="closeModal(event)">
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <h3 id="modalTitle" style="font-size: 1.2rem; font-weight: 800; color: var(--navy);">용어 주석 설명</h3>
+        <button class="close-btn" onclick="hideModal()">✕</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+    const footnotes = {
+      1: { term: "가치투자 (Value Investing)", cat: "투자 철학", def: "기업의 실제 가치보다 주가가 싸게 거래될 때 사서 제값을 받을 때까지 오래 기다리는 투자법입니다.", analogy: "10만 원짜리 명품 운동화가 매장 세일로 6만 원에 나왔을 때 사두는 것과 같아요.", example: "워렌 버핏이 코카콜라와 애플의 탄탄한 브랜드 가치를 보고 헐값 구간에서 대량 매수한 사례." },
+      2: { term: "내재가치 (Intrinsic Value)", cat: "기업 분석", def: "주가 그래프와 상관없이 그 기업이 앞으로 평생 벌어들일 현금을 현재 가치로 계산한 '진짜 몸값'입니다.", analogy: "떡볶이 가게 간판 가격이 아니라, 그 가게가 앞으로 10년간 벌어다 줄 순수익의 총합이에요.", example: "주가는 매일 오르내리지만 기업의 내재가치는 실적에 따라 천천히 움직입니다." },
+      3: { term: "안전마진 (Margin of Safety)", cat: "위험 관리", def: "내가 계산한 내재가치보다 훨씬 더 싼 가격에 주식을 사서, 혹시 내 계산이 틀려도 손해를 막아주는 여유 공간입니다.", analogy: "10톤 트럭이 지나갈 다리를 10톤에 딱 맞추지 않고 30톤까지 견디게 튼튼히 짓는 안전 여유입니다.", example: "1만 원 가치가 있는 주식을 6,000~7,000원에 매수해 30~40%의 안전마진을 확보하는 것." },
+      4: { term: "경제적 해자 (Economic Moat)", cat: "경쟁 우위", def: "옛날 성 주위에 깊은 물웅덩이를 파서 적을 막았듯, 경쟁사가 쉽게 따라올 수 없는 기업만의 독점적 방어막입니다.", analogy: "학교 앞 문구점이 하나뿐이라 모든 학생이 그곳에서만 준비물을 살 수밖에 없는 상황이에요.", example: "특허 기술, 강력한 브랜드 충성도, 네트워크 효과 등이 대표적인 해자입니다." },
+      5: { term: "전환 비용 (Switching Cost)", cat: "경쟁 우위", def: "소비자가 기존에 쓰던 제품이나 서비스를 버리고 다른 회사 제품으로 갈아탈 때 겪는 돈, 시간, 불편함의 크기입니다.", analogy: "아이폰에 수년간 모은 사진과 앱 설정 때문에 갤럭시로 바꾸기 번거롭게 느껴지는 마음이에요.", example: "기업용 소프트웨어(MS 오피스, 어도비)나 스마트폰 생태계 기업들이 높은 전환 비용을 가집니다." },
+      6: { term: "가격 결정력 (Pricing Power)", cat: "경쟁 우위", def: "원재료 값이 오르거나 물가가 올라도, 고객이 떠나지 않기 때문에 제품 가격을 당당하게 올릴 수 있는 힘입니다.", analogy: "인기 최고인 치킨집이 가격을 1,000원 올려도 손님들이 계속 주문하는 능력이에요.", example: "버핏은 '가격을 올릴 때마다 기도해야 하는 기업이 아니라, 가격을 올려도 손님이 줄지 않는 기업'을 최고로 꼽았습니다." },
+      7: { term: "복리 효과 (Compound Interest)", cat: "자산 증식", def: "원금에서 생긴 이자(수익)를 쓰지 않고 다시 원금에 합쳐서, 이자가 또 다른 이자를 낳으며 눈덩이처럼 불어나는 원리입니다.", analogy: "젖은 눈덩이를 긴 언덕에서 굴리면 처음엔 주먹만 하다가 나중엔 집채만 해지는 현상이에요.", example: "연 10% 복리로 30년을 굴리면 원금이 약 17.4배로 불어납니다." },
+      8: { term: "능력 범위 (Circle of Competence)", cat: "투자 원칙", def: "투자자 스스로 그 산업과 기업의 돈 버는 방식을 완벽히 이해하고 설명할 수 있는 지식의 영역입니다.", analogy: "내가 잘하는 과목만 골라 집중 공략하고, 모르는 문제는 찍지 않고 건너뛰는 전략이에요.", example: "버핏은 1990년대 닷컴 열풍 당시 이해하기 어려운 IT 벤처기업을 피하고 코카콜라·면도기 회사(질레트)에 집중했습니다." },
+      9: { term: "미스터 마켓 (Mr. Market)", cat: "시장 심리", def: "버핏의 스승 벤저민 그레이엄이 만든 비유로, 매일 기분에 따라 터무니없이 비싸거나 싼 가격을 부르는 변덕쟁이 주식시장을 뜻합니다.", analogy: "기분이 좋으면 1만 원짜리를 2만 원에 사겠다고 떼쓰고, 우울하면 5,000원에 팔겠다고 우는 감정 기복 심한 친구예요.", example: "미스터 마켓의 기분에 전염되지 말고, 그가 우울해서 싸게 내놓을 때만 이용해야 합니다." },
+      10: { term: "역발상 투자 (Contrarian Investing)", cat: "투자 전략", def: "대중이 공포에 질려 모두 팔아치울 때 오히려 침착하게 사들이고, 모두가 열광할 때 조심하는 투자 태도입니다.", analogy: "한여름에 겨울 패딩을 헐값에 사두었다가 한겨울에 제값을 받는 지혜로운 쇼핑법이에요.", example: "2008년 글로벌 금융위기 한복판에서 버핏이 미국 우량 기업들에 과감히 투자해 큰 수익을 거둔 사례." },
+      11: { term: "버핏 지수 (Buffett Indicator)", cat: "시장 지표", def: "한 나라의 주식시장 전체 시가총액을 그 나라의 연간 국내총생산(GDP)으로 나눈 비율로, 증시 전체가 비싼지 싼지 재는 체온계입니다.", analogy: "학생의 실제 체력(GDP)에 비해 겉으로 부풀려진 근육 점수(시가총액)가 너무 높은지 재는 건강검진표예요.", example: "보통 100% 안팎이면 적정, 150~200%를 넘어가면 시장 전체가 고온(과열) 상태라고 해석합니다." },
+      12: { term: "PER (주가수익비율)", cat: "가치 지표", def: "현재 주가를 주당순이익(1주당 1년간 번 돈)으로 나눈 값으로, 회사가 지금처럼 돈을 벌 때 투자 원금을 회수하는 데 몇 년 걸리는지 보여줍니다.", analogy: "1억 원짜리 가게가 1년에 1,000만 원씩 순수익을 남긴다면, 본전 뽑는 데 10년 걸리므로 PER은 10배입니다.", example: "PER이 낮을수록 이익에 비해 주가가 저렴하다는 뜻이지만, 앞으로 이익이 줄어들 기업은 주의해야 합니다." },
+      13: { term: "PBR (주가순자산비율)", cat: "가치 지표", def: "현재 주가를 주당순자산(회사가 가진 모든 재산에서 빚을 뺀 순수 청산가치)으로 나눈 비율입니다.", analogy: "가게 건물과 현금을 다 팔면 1억 원이 남는데, 가게 전체가 시장에서 7,000만 원에 거래된다면 PBR은 0.7배입니다.", example: "PBR 1배 미만은 이론상 회사를 당장 정리해서 재산을 나눠 갖는 것보다 주가가 싸다는 신호입니다." },
+      14: { term: "코리아 디스카운트 (Korea Discount)", cat: "한국 증시", def: "한국 기업들이 비슷한 돈을 버는 미국·일본 기업에 비해 주식시장에서 유독 낮은 가격(저PER·저PBR)으로 평가받는 현상입니다.", analogy: "똑같은 성능의 스마트폰인데 한국 브랜드라는 이유만으로 해외에서 반값에 팔리는 억울한 상황이에요.", example: "낮은 배당 성향, 불투명한 지배구조, 지정학적 리스크 등이 주요 원인으로 꼽히며 밸류업 정책으로 개선 중입니다." },
+      15: { term: "주주환원 (Shareholder Return)", cat: "기업 정책", def: "기업이 벌어들인 이익을 주주들에게 배당금으로 나눠주거나, 시장의 자사주를 사서 없애(소각) 남은 주식의 가치를 높여주는 활동입니다.", analogy: "피자 한 판을 8조각에서 6조각으로 줄여(자사주 소각) 한 조각당 크기를 키우거나, 용돈(배당)을 챙겨주는 거예요.", example: "버핏이 애플을 극찬한 큰 이유 중 하나도 애플의 꾸준한 자사주 매입·소각 정책이었습니다." },
+      16: { term: "가치 함정 (Value Trap)", cat: "위험 관리", def: "겉보기엔 PER이나 PBR이 매우 낮아 싼 주식처럼 보이지만, 실제로는 산업이 쇠퇴하고 실적이 계속 나빠져서 주가가 오르지 않는 함정입니다.", analogy: "유통기한이 다 되어가는 우유가 반값 세일을 한다고 샀다가 결국 버리게 되는 경우예요.", example: "미래 성장 동력이 없는 사양 산업 기업은 아무리 PBR이 낮아도 투자하면 안 됩니다." },
+      17: { term: "ROE (자기자본이익률)", cat: "수익성 지표", def: "기업이 주주들의 돈(자기자본)을 굴려서 1년 동안 몇 %의 순이익을 냈는지 보여주는 '장사 실력 성적표'입니다.", analogy: "친구에게 100만 원을 투자받아 1년 만에 20만 원의 순수익을 남겼다면 ROE는 20%입니다.", example: "워렌 버핏은 일시적 행운이 아니라 10년 이상 꾸준히 ROE 15% 이상을 유지하는 기업을 사랑했습니다." },
+      18: { term: "공시 (Disclosure)", cat: "기업 정보", def: "상장 기업이 투자자들을 보호하기 위해 회사의 재무 상태, 큰 계약, 경영 변동 등 중요한 사실을 공식 사이트에 투명하게 공개하는 제도입니다.", analogy: "학교가 학부모와 학생에게 시험 일정과 성적 기준을 가정통신문으로 공식 발표하는 것과 같아요.", example: "한국은 DART, 미국은 SEC EDGAR를 통해 모든 기업의 공시를 무료로 볼 수 있습니다." },
+      19: { term: "사업보고서 (10-K)", cat: "기업 정보", def: "기업이 1년 동안 어떤 사업을 했고, 얼마를 벌었으며, 어떤 위험 요인이 있는지 상세히 기록한 공식 연간 보고서입니다. (미국에서는 10-K라고 부릅니다.)", analogy: "1년 동안의 과목별 성적, 선생님 평가, 출결 기록이 모두 담긴 종합 생활기록부예요.", example: "워렌 버핏은 매일 아침 수백 페이지의 사업보고서를 읽으며 좋은 기업을 발굴했습니다." },
+      20: { term: "재무제표 (Financial Statements)", cat: "기업 정보", def: "기업의 재산 상태(재무상태표), 1년간 장사 성적(손익계산서), 실제 현금 흐름(현금흐름표)을 숫자로 정리한 3대 성적표입니다.", analogy: "내 지갑에 얼마가 있는지(재산), 이번 달 용돈을 얼마 벌고 썼는지(손익) 적은 가계부와 같아요.", example: "재무제표를 볼 줄 알면 겉만 화려하고 속은 빚투성이인 부실 기업을 걸러낼 수 있습니다." },
+      21: { term: "영업이익률 (Operating Margin)", cat: "수익성 지표", def: "전체 매출액 중에서 원가와 직원 월급, 광고비 등을 다 빼고 순수하게 본업으로 남긴 영업이익이 차지하는 비율입니다.", analogy: "1,000원짜리 레모네이드를 팔아서 재료비와 컵값을 빼고 200원이 남았다면 영업이익률은 20%입니다.", example: "영업이익률이 높고 꾸준히 유지되는 기업은 강력한 경제적 해자를 가졌을 가능성이 큽니다." },
+      22: { term: "부채비율 (Debt-to-Equity Ratio)", cat: "안정성 지표", def: "기업이 가진 순수 자기 돈(자본)에 비해 남에게 빌린 돈(부채)이 얼마나 많은지 나타내는 안전도 지표입니다.", analogy: "내 돈 1,000만 원에 은행 대출 500만 원으로 가게를 차렸다면 부채비율은 50%입니다.", example: "보통 부채비율이 100% 이하이면 재무 구조가 튼튼해 경제 위기가 와도 쉽게 망하지 않습니다." }
+    };
+
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    const navBar = document.getElementById('slideNavBar');
+
+    slides.forEach((s, idx) => {
+      const btn = document.createElement('button');
+      btn.className = 'nav-pill' + (idx === 0 ? ' active' : '');
+      btn.textContent = s.dataset.title;
+      btn.onclick = () => goToSlide(idx);
+      navBar.appendChild(btn);
+    });
+
+    function goToSlide(idx) {
+      if (idx < 0 || idx >= slides.length) return;
+      currentSlide = idx;
+      slides.forEach((s, i) => s.classList.toggle('active', i === idx));
+      document.querySelectorAll('.nav-pill').forEach((p, i) => p.classList.toggle('active', i === idx));
+      document.getElementById('slideCounter').textContent = `${idx + 1} / ${slides.length}`;
+      document.getElementById('progressBar').style.width = `${((idx + 1) / slides.length) * 100}%`;
+      document.getElementById('btnPrev').disabled = idx === 0;
+      document.getElementById('btnNext').disabled = idx === slides.length - 1;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function changeSlide(delta) { goToSlide(currentSlide + delta); }
+
+    function setMode(mode) {
+      if (mode === 'scroll') {
+        document.body.classList.add('scroll-mode');
+        document.getElementById('btnScrollMode').classList.add('btn-primary');
+        document.getElementById('btnSlideMode').classList.remove('btn-primary');
+        document.getElementById('slideNavBar').style.display = 'none';
+      } else {
+        document.body.classList.remove('scroll-mode');
+        document.getElementById('btnSlideMode').classList.add('btn-primary');
+        document.getElementById('btnScrollMode').classList.remove('btn-primary');
+        document.getElementById('slideNavBar').style.display = 'flex';
+        goToSlide(currentSlide);
+      }
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (document.body.classList.contains('scroll-mode')) return;
+      if (document.getElementById('modalBackdrop').classList.contains('open')) {
+        if (e.key === 'Escape') hideModal();
+        return;
+      }
+      if (e.target.tagName === 'INPUT') return;
+      if (e.key === 'ArrowRight') changeSlide(1);
+      if (e.key === 'ArrowLeft') changeSlide(-1);
+    });
+
+    function showFn(id) {
+      const item = footnotes[id];
+      if (!item) return;
+      document.getElementById('modalTitle').textContent = `[주석 ${id}] ${item.term}`;
+      document.getElementById('modalBody').innerHTML = `
+        <span class="part-badge">${item.cat}</span>
+        <p style="font-size: 1.03rem; font-weight: 700; margin: 10px 0 14px; color: var(--ink);">${item.def}</p>
+        <div class="analogy-box" style="margin-bottom: 14px;">💡 <strong>중학생 눈높이 비유:</strong> ${item.analogy}</div>
+        <div class="card" style="background: #f8fafc;">
+          <strong>📌 실제 시장 사례:</strong>
+          <p style="margin-top: 6px; font-size: 0.94rem;">${item.example}</p>
+        </div>
+        <div style="margin-top: 18px; text-align: right;">
+          <button class="btn btn-gold" onclick="openGlossary()">📖 전체 22개 용어 사전 보기</button>
+        </div>
+      `;
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    function openGlossary() {
+      document.getElementById('modalTitle').textContent = "📖 투자 핵심 용어 주석 사전 (총 22개)";
+      let html = `<input type="text" id="glossSearch" class="preset-input" style="width: 100%; margin-bottom: 14px;" placeholder="용어 이름이나 키워드로 검색해 보세요 (예: 해자, PBR, 공시)..." oninput="filterGlossary()" /><div id="glossList">`;
+      html += renderGlossaryItems('');
+      html += `</div>`;
+      document.getElementById('modalBody').innerHTML = html;
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    function renderGlossaryItems(q) {
+      return Object.entries(footnotes)
+        .filter(([_, v]) => !q || v.term.toLowerCase().includes(q) || v.def.includes(q) || v.cat.includes(q))
+        .map(([k, v]) => `
+          <div class="glossary-item">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px; gap:8px;">
+              <strong style="color:var(--navy);">[주석 ${k}] ${v.term}</strong>
+              <span class="part-badge" style="margin:0;">${v.cat}</span>
+            </div>
+            <p style="font-size:0.9rem; margin-bottom:6px; color:var(--ink-secondary);">${v.def}</p>
+            <p style="font-size:0.84rem; color:#92400e; font-weight:600;">💡 ${v.analogy}</p>
+          </div>
+        `).join('');
+    }
+
+    function filterGlossary() {
+      const q = document.getElementById('glossSearch').value.trim().toLowerCase();
+      document.getElementById('glossList').innerHTML = renderGlossaryItems(q);
+    }
+
+    function hideModal() { document.getElementById('modalBackdrop').classList.remove('open'); }
+    function closeModal(e) { if (e.target.id === 'modalBackdrop') hideModal(); }
+
+    // Checklist
+    function setPreset(name, arr) {
+      document.getElementById('companyInput').value = name;
+      document.querySelectorAll('.s-chk').forEach((c, i) => c.checked = arr[i]);
+      calcScore();
+    }
+    function calcScore() {
+      const name = document.getElementById('companyInput').value.trim() || '선택한 기업';
+      const count = Array.from(document.querySelectorAll('.s-chk')).filter(c => c.checked).length;
+      const score = count * 20;
+      document.getElementById('scoreTitle').textContent = `${name} 진단 점수: ${score}점 / 100점`;
+      document.getElementById('scoreBarFill').style.width = `${score}%`;
+      let badge = '주의 필요', msg = `⚠️ '${name}'은(는) 아직 내 능력 범위 밖이거나 투기 위험이 높습니다. 버핏이라면 '패스'할 가능성이 높아요!`;
+      if (score === 100) { badge = '버핏 최애 후보'; msg = `🎉 '${name}'은(는) 버핏이 사랑하는 완벽한 해자·가치 기업 후보입니다!`; }
+      else if (score >= 60) { badge = '기본기 양호'; msg = `👍 '${name}'은(는) 기본기가 탄탄합니다. 부족한 항목(안전마진·재무)을 더 점검해 보세요.`; }
+      document.getElementById('scoreBadge').textContent = badge;
+      document.getElementById('scoreDesc').textContent = msg;
+    }
+
+    // Info Switcher
+    function switchInfoTab(type) {
+      document.getElementById('tabFact').classList.toggle('active', type === 'fact');
+      document.getElementById('tabRumor').classList.toggle('active', type === 'rumor');
+      const box = document.getElementById('infoTabContent');
+      if (type === 'fact') {
+        box.innerHTML = `<div class="callout-title">✅ 버핏식 공시·팩트 체크 태도</div>
+        <p><strong>"남의 말은 믿지 말고, 회사가 직접 제출한 공식 성적표(DART · SEC 10-K)를 읽어라!"</strong><br/>공식 사이트에서 최근 5년 매출 성장, 영업이익률, 부채비율을 직접 확인하면 폭락장이 와도 "이 회사는 튼튼하니까 괜찮아"라며 흔들리지 않는 확신이 생깁니다.</p>`;
+      } else {
+        box.innerHTML = `<div class="callout-title" style="color: var(--rose);">❌ 소문·단기 차트에 의존할 때 생기는 일</div>
+        <p><strong>"친구 추천이나 유튜브 자극적 썸네일만 보고 산 주식은, 주가가 5%만 떨어져도 공포에 팔게 됩니다."</strong><br/>회사가 어떻게 돈을 버는지 스스로 확인하지 않았기 때문에, 미스터 마켓이 겁을 줄 때 이성적인 판단을 내릴 기준이 전혀 없습니다.</p>`;
+      }
+    }
+    switchInfoTab('fact');
+
+    // Compound Interest Simulator
+    function formatKRW(manwon) {
+      if (manwon >= 10000) {
+        const eok = Math.floor(manwon / 10000);
+        const rem = Math.round(manwon % 10000);
+        return rem > 0 ? `${eok}억 ${rem.toLocaleString()}만 원` : `${eok}억 원`;
+      }
+      return `${Math.round(manwon).toLocaleString()}만 원`;
+    }
+
+    function updateCompound() {
+      const init = Number(document.getElementById('rngInit').value);
+      const monthly = Number(document.getElementById('rngMonthly').value);
+      const rate = Number(document.getElementById('rngRate').value);
+      const years = Number(document.getElementById('rngYears').value);
+
+      document.getElementById('lblInit').textContent = formatKRW(init);
+      document.getElementById('lblMonthly').textContent = `${monthly}만 원`;
+      document.getElementById('lblRate').textContent = `${rate}%`;
+      document.getElementById('lblYears').textContent = `${years}년`;
+
+      const rMonth = (rate / 100) / 12;
+      let total = init;
+      let principal = init;
+      const ptsTotal = [total];
+      const ptsPrin = [principal];
+
+      for (let y = 1; y <= years; y++) {
+        for (let m = 0; m < 12; m++) {
+          total = total * (1 + rMonth) + monthly;
+          principal += monthly;
+        }
+        ptsTotal.push(total);
+        ptsPrin.push(principal);
+      }
+
+      const gain = total - principal;
+      const mult = principal > 0 ? (total / principal).toFixed(1) : '1.0';
+      document.getElementById('valPrincipal').textContent = formatKRW(principal);
+      document.getElementById('valTotal').textContent = formatKRW(total);
+      document.getElementById('valGain').textContent = `+${formatKRW(gain)} (${mult}배)`;
+
+      const svg = document.getElementById('compoundSvg');
+      const W = 720, H = 225, padL = 64, padR = 24, padT = 24, padB = 32;
+      const maxVal = Math.max(...ptsTotal, 100);
+      const toX = (i) => padL + (i / years) * (W - padL - padR);
+      const toY = (v) => H - padB - (v / maxVal) * (H - padT - padB);
+
+      const pathTotal = ptsTotal.map((v, i) => `${i === 0 ? 'M' : 'L'}${toX(i).toFixed(1)},${toY(v).toFixed(1)}`).join(' ');
+      const areaTotal = `${pathTotal} L${toX(years).toFixed(1)},${H - padB} L${padL},${H - padB} Z`;
+      const pathPrin = ptsPrin.map((v, i) => `${i === 0 ? 'M' : 'L'}${toX(i).toFixed(1)},${toY(v).toFixed(1)}`).join(' ');
+
+      const midY = (padT + H - padB) / 2;
+      svg.innerHTML = `
+        <defs>
+          <linearGradient id="compGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#059669" stop-opacity="0.28"/>
+            <stop offset="100%" stop-color="#059669" stop-opacity="0.02"/>
+          </linearGradient>
+        </defs>
+        <line x1="${padL}" y1="${padT}" x2="${W - padR}" y2="${padT}" stroke="#f1f5f9" />
+        <line x1="${padL}" y1="${midY}" x2="${W - padR}" y2="${midY}" stroke="#f1f5f9" />
+        <line x1="${padL}" y1="${H - padB}" x2="${W - padR}" y2="${H - padB}" stroke="#cbd5e1" />
+        <line x1="${padL}" y1="${padT}" x2="${padL}" y2="${H - padB}" stroke="#cbd5e1" />
+        <path d="${areaTotal}" fill="url(#compGrad)" />
+        <path d="${pathTotal}" fill="none" stroke="#059669" stroke-width="3.5" stroke-linecap="round" />
+        <path d="${pathPrin}" fill="none" stroke="#64748b" stroke-width="2.5" stroke-dasharray="6,4" />
+        <circle cx="${toX(years).toFixed(1)}" cy="${toY(total).toFixed(1)}" r="5" fill="#059669" />
+        <text x="${padL + 12}" y="38" font-size="12" font-weight="800" fill="#059669">● 복리 총자산 (${formatKRW(total)})</text>
+        <text x="${padL + 12}" y="58" font-size="12" font-weight="700" fill="#64748b">--- 누적 원금 (${formatKRW(principal)})</text>
+        <text x="${padL}" y="${H - 10}" font-size="11" font-weight="700" fill="#64748b">0년</text>
+        <text x="${(padL + W - padR)/2 - 14}" y="${H - 10}" font-size="11" font-weight="700" fill="#64748b">${Math.round(years/2)}년</text>
+        <text x="${W - padR - 32}" y="${H - 10}" font-size="11" font-weight="700" fill="#64748b">${years}년 후</text>
+      `;
+    }
+    updateCompound();
+
+    // Mr. Market Game
+    const mmScenarios = [
+      { mood: "😰 공포에 질린 미스터 마켓", price: 6000, tag: "내재가치(10,000원) 대비 40% 할인!", msg: "경제 위기 뉴스가 떴어요! 진짜 가치 10,000원짜리 주식인데 무서워서 못 견디겠어요. <strong>6,000원</strong>에 제발 사주세요!" },
+      { mood: "😐 차분한 미스터 마켓", price: 10000, tag: "내재가치와 동일한 가격 (10,000원)", msg: "오늘은 특별한 뉴스가 없네요. 내재가치 그대로 <strong>10,000원</strong>에 거래합시다." },
+      { mood: "🤩 흥분해서 들뜬 미스터 마켓", price: 16000, tag: "내재가치 대비 60% 비싼 거품!", msg: "모두가 이 주식을 사려고 난리예요! 지금 안 사면 늦습니다! <strong>16,000원</strong>에 파실래요?" },
+      { mood: "😭 패닉에 빠진 미스터 마켓", price: 5000, tag: "내재가치 대비 50% 초특가 세일!", msg: "폭락장입니다! 다 끝났어요! 10,000원짜리 우량주지만 당장 현금이 필요하니 <strong>5,000원</strong>에 넘깁니다!" },
+      { mood: "🙂 약간 기분 좋은 미스터 마켓", price: 11500, tag: "내재가치 대비 15% 웃돈", msg: "실적이 잘 나왔다고 하네요. 오늘 가격은 <strong>11,500원</strong>입니다." },
+      { mood: "🚀 광기에 휩싸인 미스터 마켓", price: 18000, tag: "내재가치 대비 80% 광기 고점!", msg: "우주 끝까지 갈 주식입니다! 제가 <strong>18,000원</strong>을 드릴 테니 저한테 파세요!" },
+      { mood: "🏁 7일차 최종 결산", price: 10000, tag: "내재가치 10,000원 회귀 완료", msg: "일주일간의 변덕이 끝나고 주가가 본래 내재가치인 <strong>10,000원</strong>으로 돌아왔습니다!" }
+    ];
+    let mmIdx = 0, mmCash = 50000, mmShares = 0;
+
+    function renderMM() {
+      const s = mmScenarios[mmIdx];
+      document.getElementById('mmDay').textContent = `${mmIdx + 1}일차 / ${mmScenarios.length}일차`;
+      document.getElementById('mmCash').textContent = `${mmCash.toLocaleString()}원`;
+      document.getElementById('mmShares').textContent = `${mmShares}주`;
+      const totalVal = mmCash + mmShares * 10000;
+      document.getElementById('mmTotal').textContent = `${totalVal.toLocaleString()}원`;
+      document.getElementById('mmMood').textContent = s.mood;
+      document.getElementById('mmTag').textContent = s.tag;
+      document.getElementById('mmMsg').innerHTML = s.msg;
+      if (mmIdx === mmScenarios.length - 1) {
+        document.getElementById('mmButtons').innerHTML = `<button class="btn btn-primary" onclick="resetMM()">🔄 처음부터 다시 해보기</button>`;
+        const profit = totalVal - 50000;
+        document.getElementById('mmFeedback').textContent = profit > 0
+          ? `🎉 대성공! 미스터 마켓의 공포에 사고 광기에 팔아 +${profit.toLocaleString()}원의 수익을 냈습니다!`
+          : `💡 게임 종료! 내재가치(10,000원)보다 쌀 때(5,000~6,000원) 사고 비쌀 때(16,000~18,000원) 파는 연습을 다시 해보세요!`;
+      }
+    }
+
+    function mmAct(type) {
+      const s = mmScenarios[mmIdx];
+      let fb = '';
+      if (type === 'buy') {
+        if (mmCash < s.price) { document.getElementById('mmFeedback').textContent = '⚠️ 보유 현금이 부족해서 살 수 없습니다!'; return; }
+        mmCash -= s.price;
+        mmShares += 1;
+        fb = s.price < 10000
+          ? `✅ 훌륭한 버핏식 매수! 10,000원 가치를 ${s.price.toLocaleString()}원에 사서 안전마진을 확보했습니다.`
+          : `⚠️ 주의! 내재가치(10,000원)보다 비싸거나 같은 가격(${s.price.toLocaleString()}원)에 매수했습니다.`;
+      } else if (type === 'sell') {
+        if (mmShares <= 0) { document.getElementById('mmFeedback').textContent = '⚠️ 팔 수 있는 주식이 0주입니다!'; return; }
+        mmCash += s.price;
+        mmShares -= 1;
+        fb = s.price > 10000
+          ? `✅ 명쾌한 매도! 흥분한 미스터 마켓에게 ${s.price.toLocaleString()}원의 비싼 값으로 넘겼습니다.`
+          : `⚠️ 아쉬운 매도! 10,000원짜리 주식을 헐값(${s.price.toLocaleString()}원)에 넘겼습니다.`;
+      } else {
+        fb = '☕ 가격이 애매할 땐 아무것도 하지 않고 기다리는 것도 훌륭한 투자입니다.';
+      }
+      document.getElementById('mmFeedback').textContent = fb;
+      mmIdx++;
+      renderMM();
+    }
+
+    function resetMM() {
+      mmIdx = 0; mmCash = 50000; mmShares = 0;
+      document.getElementById('mmFeedback').textContent = '';
+      document.getElementById('mmButtons').innerHTML = `
+        <button class="btn btn-primary" onclick="mmAct('buy')">🛒 1주 매수하기 (싸게 사기)</button>
+        <button class="btn" onclick="mmAct('hold')">☕ 그냥 지켜보기 (관망)</button>
+        <button class="btn btn-gold" onclick="mmAct('sell')">💰 1주 매도하기 (비싸게 팔기)</button>
+      `;
+      renderMM();
+    }
+    renderMM();
+
+    // Quiz
+    const quizData = [
+      {
+        q: "Q1. 워렌 버핏이 말하는 '경제적 해자(Economic Moat)'의 가장 정확한 뜻은 무엇인가요?",
+        opts: [
+          "하루 만에 주가가 30% 이상 급등하는 단기 유행 테마",
+          "경쟁사가 쉽게 따라올 수 없는 브랜드·전환비용·기술력 같은 독점적 방어막",
+          "회사가 은행에서 돈을 최대한 많이 빌려 사업을 키우는 전략"
+        ],
+        ans: 1,
+        exp: "해자는 성 주위의 깊은 물웅덩이처럼, 경쟁사의 공격을 막아내고 오랜 기간 높은 이익을 지키게 해주는 기업만의 경쟁 우위입니다."
+      },
+      {
+        q: "Q2. 10,000원짜리 내재가치를 가진 주식을 6,500원에 매수했을 때 확보한 3,500원의 여유 공간을 무엇이라 부르나요?",
+        opts: ["안전마진 (Margin of Safety)", "버핏 지수 (Buffett Indicator)", "가치 함정 (Value Trap)"],
+        ans: 0,
+        exp: "안전마진은 내 계산이 일부 빗나가거나 시장이 흔들려도 원금 손실을 방어해 주는 가장 중요한 안전장치입니다."
+      },
+      {
+        q: "Q3. 공포에 빠진 폭락장에서도 이성적으로 매수하기 위해 버핏이 평소 강조한 습관이 아닌 것은?",
+        opts: [
+          "평온한 날 미리 우량주의 적정 매수 가격표를 적어둔다",
+          "항상 20~30%의 현금 안전벨트를 계좌에 남겨둔다",
+          "1분마다 주가 그래프와 자극적인 속보 뉴스를 계속 새로고침한다"
+        ],
+        ans: 2,
+        exp: "1분 단위 시세판과 공포 뉴스는 이성을 마비시킵니다. 버핏은 조용한 오마하에서 공식 사업보고서만 차분히 읽었습니다."
+      },
+      {
+        q: "Q4. 한국 기업의 공식 재무제표·배당·사업보고서를 가장 정확하게 무료로 확인할 수 있는 국가 공식 사이트는?",
+        opts: ["금융감독원 전자공시시스템 (DART)", "미국 증권거래위원회 (SEC EDGAR)", "데이터로마 (Dataroma)"],
+        ans: 0,
+        exp: "한국 상장사의 모든 공식 공시는 금융감독원 DART에서, 미국 상장사의 10-K 보고서는 SEC EDGAR에서 확인할 수 있습니다."
+      },
+      {
+        q: "Q5. 2027년 한·미 증시 진단에서 한국 코스피처럼 PBR 1배 미만 기업에 투자할 때 가장 주의해야 할 함정은?",
+        opts: [
+          "이익은 계속 줄어들고 성장 동력이 없는데 겉보기 가격만 싼 '가치 함정'",
+          "기업이 배당을 늘리고 자사주를 소각하는 주주환원 정책",
+          "영업이익률이 10년 동안 꾸준히 15% 이상 유지되는 현상"
+        ],
+        ans: 0,
+        exp: "단순히 숫자상 싸 보이기만 하고 미래가 없는 '가치 함정'을 피하고, 실제로 돈을 잘 벌며 주주환원을 실행하는 1등 기업을 골라야 합니다."
+      }
+    ];
+
+    let quizSolved = 0, quizRight = 0;
+    const qc = document.getElementById('quizContainer');
+    quizData.forEach((item, qi) => {
+      const div = document.createElement('div');
+      div.className = 'quiz-card';
+      div.innerHTML = `<div class="quiz-q-title">${item.q}</div>` +
+        item.opts.map((o, oi) => `<button class="quiz-opt" onclick="checkQuiz(${qi}, ${oi}, this)">${oi + 1}. ${o}</button>`).join('') +
+        `<div class="quiz-exp" id="qexp-${qi}">💡 <strong>해설:</strong> ${item.exp}</div>`;
+      qc.appendChild(div);
+    });
+
+    function checkQuiz(qi, oi, btn) {
+      const parent = btn.parentElement;
+      const btns = parent.querySelectorAll('.quiz-opt');
+      btns.forEach((b, idx) => {
+        b.disabled = true;
+        if (idx === quizData[qi].ans) b.classList.add('correct');
+        else if (idx === oi) b.classList.add('wrong');
+      });
+      quizSolved++;
+      if (oi === quizData[qi].ans) quizRight++;
+      document.getElementById('quizScoreText').textContent = `(현재 정답: ${quizRight} / ${quizData.length}문제)`;
+      document.getElementById(`qexp-${qi}`).style.display = 'block';
+    }
+  </script>
+</body>
+</html>
